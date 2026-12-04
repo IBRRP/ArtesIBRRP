@@ -61,7 +61,7 @@ Se gerar imagem rasterizada, confira o enquadramento com:
 
 1. **Trave o número da versão `v<N>` aprovada** (não incremente ao gerar os demais formatos).
 2. No fluxo sem Canva, faça o rescale/regeração final fiel do `16:9` para `FullHD16-9` (`1920×1080`).
-3. Gere os formatos derivados mantendo a mesma versão `v<N>`:
+3. Gere os formatos derivados mantendo a mesma versão `v<N>`. **Não faça um simples recorte (crop) do `16:9`**: recomponha o layout preservando a mesma ideia, identidade e elementos, mas **redimensionando e reposicionando** textos, hierarquia e ativos para o melhor aproveitamento do espaço disponível em cada proporção:
    - `Square1-1` (`1080×1080`, margem segura `8%` — ver [`assets/gabarito-square-1-1.svg`](assets/gabarito-square-1-1.svg))
    - `Story9-16` (`1080×1920`, evitar topo `14%` e base `20%` — ver [`assets/gabarito-story-9-16.svg`](assets/gabarito-story-9-16.svg))
    - Outros formatos solicitados, se houver.

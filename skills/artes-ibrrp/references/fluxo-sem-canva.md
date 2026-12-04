@@ -20,7 +20,8 @@ Escolha o melhor recurso disponível no ambiente do assistente:
 2. **Etapa 2 — Rescale / Regeração em `FullHD16-9` (`1920×1080`):**
    - Somente após **aprovação explícita** do rascunho pelo usuário, faça o rescale ou regeração final fiel em `1920×1080` (`--quality final`), mantendo exatamente a **mesma versão `v<N>`** aprovada.
 3. **Etapa 3 — Derivação de Formatos (`Square1-1` e `Story9-16`):**
-   - Com a mesma identidade, paleta, textos e **mesmo número de versão `v<N>`**, gere:
+   - **Recomposição (não crop):** nunca gere os demais formatos apenas recortando (crop) o `16:9`. Recomponha cada arte mantendo a mesma ideia, identidade, paleta, tipografia e elementos principais, porém **redimensionando e reposicionando** as informações e os elementos visuais para o melhor aproveitamento do espaço disponível dentro da zona segura de cada formato:
      - `Square1-1` (`1080×1080`) respeitando margem externa de `8%` (`86px`).
      - `Story9-16` (`1080×1920`) evitando topo `14%` (`269px`) e base `20%` (`384px`).
+   - Mantenha exatamente o **mesmo número de versão `v<N>`** aprovado.
    - Salve elementos soltos reaproveitáveis que tenham sido gerados separadamente em `_imagemRef/`.

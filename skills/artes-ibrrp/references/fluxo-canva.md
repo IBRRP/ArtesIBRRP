@@ -34,4 +34,6 @@ Use este fluxo quando o assistente tiver acesso ao **Canva.com** via MCP.
    - **Se o Canva MCP não permitir ajuste fino de sobreposição/camadas em algum detalhe:** deixe todos os elementos atômicos e textos editáveis já posicionados no design, entregue o link do design no Canva e informe exatamente o ajuste de camada a finalizar.
 3. **Pós-aprovação:**
    - Exporte o `FullHD16-9` aprovado para `<Ministerio>/YYYYMMDD_<NOME_DA_ARTE>_v<N>_FullHD16-9.<ext>`.
-   - **Trave a versão `v<N>`** (não incremente!) e crie os formatos derivados `Square1-1` (`1080×1080`) e `Story9-16` (`1080×1920`) respeitando suas zonas seguras, exportando ambos para a mesma pasta `<Ministerio>/`.
+   - **Trave a versão `v<N>`** (não incremente!) e crie os formatos derivados `Square1-1` (`1080×1080`) e `Story9-16` (`1080×1920`).
+   - **Recomposição (não crop):** mesmo ao partir de `resize-design` ou de um novo canvas no Canva, **nunca apenas recorte** o `16:9`. Reorganize, redimensione e reposicione as camadas editáveis de texto e os ativos atômicos para aproveitar da melhor forma o espaço útil e respeitar a zona segura de cada formato.
+   - Exporte os formatos derivados para a mesma pasta `<Ministerio>/`.

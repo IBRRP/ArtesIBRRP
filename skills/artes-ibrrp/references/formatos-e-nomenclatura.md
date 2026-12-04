@@ -38,3 +38,5 @@ Use `python scripts/config_manager.py next-filename ...` para calcular o nome pa
 | `Story9-16` | `1080×1920` | `9:16` | Evitar topo `14%` (`0..269px`) e base `20%` (`1536..1920px`). Área segura `y = 269..1536`. |
 
 *(Outros formatos solicitados devem seguir nomes lógicos sem dois-pontos `:` — ex.: `A4Retrato`, `Banner3x1`.)*
+
+> **Regra de recomposição (não crop):** ao derivar `Square1-1`, `Story9-16` ou outros formatos a partir do `FullHD16-9` aprovado, nunca faça um simples recorte (crop). Mantenha o mesmo conceito e identidade visual, mas **redimensione e reposicione** as informações e os elementos para aproveitar melhor o espaço disponível dentro da zona segura de cada proporção.
