@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect x="0" y="0" width="1080" height="1920" fill="#1B2026" />
+  <!-- Zona segura Story 9:16: evita topo 14% (0..269) e base 20% (1536..1920) -->
+  <rect x="0" y="269" width="1080" height="1267" fill="#7AC100" fill-opacity="0.88" />
+  <line x1="0" y1="269" x2="1080" y2="269" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 8" />
+  <line x1="0" y1="1536" x2="1080" y2="1536" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 8" />
+
+  <text x="540" y="145" text-anchor="middle" fill="#D5DCE4" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">
+    TOPO 14% (0–269px) — Interface Stories/Status
+  </text>
+  <text x="540" y="840" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700">
+    GABARITO STORY 9:16
+  </text>
+  <text x="540" y="905" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600">
+    1080×1920 · Área segura (y = 269..1536)
+  </text>
+  <rect x="140" y="950" width="800" height="100" rx="14" fill="#2A6E00" fill-opacity="0.85" />
+  <text x="540" y="1010" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    Mantenha textos, logos e rostos na área verde.
+  </text>
+  <text x="540" y="1735" text-anchor="middle" fill="#D5DCE4" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">
+    BASE 20% (1536–1920px) — Campo de resposta/CTA
+  </text>
+</svg>

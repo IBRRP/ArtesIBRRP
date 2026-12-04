@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- Fundo e faixas de corte/UI (0..150 e 930..1080) -->
+  <rect x="0" y="0" width="1920" height="1080" fill="#1B2026" />
+  <!-- Área segura verde exata: y=150..930 (780px) -->
+  <rect x="0" y="150" width="1920" height="780" fill="#7AC100" fill-opacity="0.88" />
+  <line x1="0" y1="150" x2="1920" y2="150" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 8" />
+  <line x1="0" y1="930" x2="1920" y2="930" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 8" />
+
+  <text x="960" y="88" text-anchor="middle" fill="#D5DCE4" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600">
+    FAIXA SUPERIOR (0–150px) — Evite textos e rostos
+  </text>
+
+  <text x="960" y="480" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700">
+    GABARITO 1920×1080
+  </text>
+  <text x="960" y="545" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600">
+    Área segura (y = 150..930 · 780px)
+  </text>
+  <rect x="520" y="585" width="880" height="110" rx="14" fill="#2A6E00" fill-opacity="0.85" />
+  <text x="960" y="635" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="30">
+    Mantenha textos e rostos dentro da área verde.
+  </text>
+  <text x="960" y="673" text-anchor="middle" fill="#E6F7CC" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    As faixas escuras podem sofrer corte em diferentes telas.
+  </text>
+
+  <text x="960" y="1018" text-anchor="middle" fill="#D5DCE4" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600">
+    FAIXA INFERIOR (930–1080px) — Evite textos e rostos
+  </text>
+</svg>

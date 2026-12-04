@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect x="0" y="0" width="1080" height="1080" fill="#1B2026" />
+  <!-- Zona segura Square 1:1: margem de 8% (86px) em todos os lados -->
+  <rect x="86" y="86" width="908" height="908" fill="#7AC100" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 8" />
+
+  <text x="540" y="52" text-anchor="middle" fill="#D5DCE4" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600">
+    MARGEM EXTERNA 8% (86px) — Respiro visual
+  </text>
+  <text x="540" y="495" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">
+    GABARITO 1:1
+  </text>
+  <text x="540" y="555" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">
+    1080×1080 · Área segura central (908×908)
+  </text>
+  <rect x="180" y="595" width="720" height="90" rx="14" fill="#2A6E00" fill-opacity="0.85" />
+  <text x="540" y="650" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="26">
+    Mantenha textos, logos e rostos dentro da área verde.
+  </text>
+</svg>

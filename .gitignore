@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Segredos, configurações e caches locais
+.env
+.env.*
+config.json
+brand-manual.md
+brand-manual.meta.json
+
+# Temporários e sistema operacional
+*.tmp
+.tmp/
+.DS_Store
+Thumbs.db
+Desktop.ini
