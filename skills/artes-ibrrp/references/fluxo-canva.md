@@ -4,7 +4,7 @@ Use este fluxo quando o assistente tiver acesso ao **Canva.com** via MCP.
 
 ## Princípios Obrigatórios
 
-1. **Textos 100% editáveis no Canva:** nunca rasterize títulos, datas, horários ou locais dentro de imagens geradas. Todo texto deve ser inserido como camada de texto editável no Canva, seguindo as fontes e cores do `brand-manual.md`.
+1. **Textos 100% editáveis no Canva (fontes estritas do Manual):** nunca rasterize títulos, datas, horários ou locais dentro de imagens geradas. Todo texto deve ser inserido como camada de texto editável no Canva, usando **exclusivamente** as fontes e cores definidas em `brand-manual.md`. Nunca utilize fontes externas ou decorativas fora do Manual da Marca sem um pedido específico e explícito do usuário; se alguma fonte oficial não estiver disponível no ambiente, informe o usuário antes de substituir.
 2. **Geração Atômica de Elementos:** qualquer imagem gerada para compor a arte deve ser criada na **menor parte lógica possível** e montada no Canva, **jamais** tudo fundido em uma única imagem.
    - *Exemplo:* para compor "uma xícara sobre um pires com líquido quente e fumaça", gere e suba separadamente:
      1. `xicara.svg` (ou `.png`)

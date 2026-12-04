@@ -13,6 +13,7 @@ Escolha o melhor recurso disponível no ambiente do assistente:
 
 1. **Etapa 1 — Rascunho `16:9` em Baixa Resolução (`v0`, `v1`, ...):**
    - Para economizar tokens e tempo de iteração, gere a composição `16:9` inicialmente em **baixa resolução** (`--quality draft` no fallback, ou tamanho reduzido no gerador nativo).
+   - **Tipografia estrita do Manual:** toda tipografia (seja em SVGs gerados em código ou em instruções de prompt para geração raster) deve usar **exclusivamente** as fontes oficiais definidas em `brand-manual.md`. É proibido usar fontes fora do Manual da Marca sem pedido específico e explícito do usuário; se uma fonte oficial não estiver disponível, interrompa e informe o usuário antes de substituir.
    - Mantenha textos e rostos estritamente dentro da faixa segura (`y = 150..930` proporcional, ou seja, evitando os `13.89%` superiores e `13.89%` inferiores).
    - Valide visualmente com `python scripts/check_safe_zone.py --image <rascunho> --format FullHD16-9 --output <preview>`.
    - Salve a amostra como `YYYYMMDD_<NOME_DA_ARTE>_v0_FullHD16-9.<ext>` (incrementando `v1`, `v2` a cada revisão).

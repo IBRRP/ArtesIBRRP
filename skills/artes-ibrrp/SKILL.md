@@ -7,6 +7,8 @@ description: Cria artes de divulgação de eventos da IBRRP (FullHD16-9 com gaba
 
 Execute os passos abaixo em ordem estrita. **Não pule etapas** e **não deduza informações ausentes**.
 
+> **Regra obrigatória de tipografia:** Utilize **exclusivamente** as fontes definidas no Manual da Marca (`brand-manual.md`). É proibido usar qualquer fonte fora do Manual da Marca sem um **pedido específico e explícito** do usuário. Se uma fonte oficial não estiver disponível na ferramenta/ambiente, interrompa e informe o usuário antes de aplicar qualquer substituição.
+
 ## Passo 1 — Pré-voo de Configuração e Manual da Marca
 
 1. Execute na pasta da skill:
@@ -39,8 +41,8 @@ Leia [`references/grill-me-briefing.md`](references/grill-me-briefing.md) e vali
 
 Consulte [`references/formatos-e-nomenclatura.md`](references/formatos-e-nomenclatura.md) e o gabarito [`assets/gabarito-16-9.svg`](assets/gabarito-16-9.svg) (em `1920×1080`, **mantenha textos e rostos dentro da área verde `y = 150..930`**).
 
-- Se `canva_connected == true`: siga [`references/fluxo-canva.md`](references/fluxo-canva.md) (textos editáveis no Canva + geração atômica de elementos em SVG ou PNG transparente).
-- Se `canva_connected == false`: siga [`references/fluxo-sem-canva.md`](references/fluxo-sem-canva.md) (rascunho `16:9` em baixa resolução para economizar tokens).
+- Se `canva_connected == true`: siga [`references/fluxo-canva.md`](references/fluxo-canva.md) (textos editáveis no Canva com fontes estritas do `brand-manual.md` + geração atômica de elementos em SVG ou PNG transparente).
+- Se `canva_connected == false`: siga [`references/fluxo-sem-canva.md`](references/fluxo-sem-canva.md) (rascunho `16:9` em baixa resolução para economizar tokens, respeitando estritamente as fontes do `brand-manual.md`).
 
 Calcule o nome padronizado com:
 `python scripts/config_manager.py next-filename --ministry "<Ministerio>" --date YYYYMMDD --name "<NomeEvento>" --format FullHD16-9`
